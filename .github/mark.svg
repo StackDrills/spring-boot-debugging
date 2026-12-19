@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-label="StackDrills">
+<rect width="128" height="128" rx="28" fill="#14243D"/>
+<path fill="#ACF06B" d="M22 42 64 20 106 42 64 64Z"/>
+<path fill="#F9FAED" d="M22 56 64 78 106 56V70L64 92 22 70Z"/>
+<path fill="#F9FAED" d="M22 81 64 103 106 81V95L64 117 22 95Z" transform="translate(0 -3)"/>
+<path fill="none" stroke="#14243D" stroke-width="5" d="m50 37 10 5-10 5m15 0h13"/>
+</svg>
