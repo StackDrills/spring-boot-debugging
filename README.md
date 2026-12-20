@@ -39,6 +39,8 @@ cd challenge-01
 
 Open `challenge-01/pom.xml` in your IDE to debug. If you're stuck, open the [hints](challenge-01/HINTS.md) one at a time. After your attempt, use the [interview questions](docs/interview-questions.md) and [scorecard](docs/scoring-guide.md).
 
-## Help improve the next case
+## How did it go?
 
-On GitHub, choose **Issues → New issue → Challenge feedback**. We'd like to hear where you lost time, including setup problems. Reports are public. Keep solutions and personal details out of your feedback.
+[Share feedback on Challenge 01](https://docs.google.com/forms/d/e/1FAIpQLSe_Qup1yqmr-qOFuLrVsUE7242bAdvZgXV_SzKO8abF5qBhMg/viewform) · About a minute. No sign-in required. Leave your email blank to respond anonymously. If you got stuck during setup, we'd like to hear about that too.
+
+Prefer to report a problem publicly? Choose **Issues → New issue → Challenge feedback**. Please leave out solutions and personal details.
